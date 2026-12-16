@@ -1,0 +1,12 @@
+F:\Yooora\Projects\Friend Peanut\backend\src\backend\FriendPeanut.Domain\bin\Debug\net10.0\FriendPeanut.Domain.deps.json
+F:\Yooora\Projects\Friend Peanut\backend\src\backend\FriendPeanut.Domain\bin\Debug\net10.0\FriendPeanut.Domain.dll
+F:\Yooora\Projects\Friend Peanut\backend\src\backend\FriendPeanut.Domain\bin\Debug\net10.0\FriendPeanut.Domain.pdb
+F:\Yooora\Projects\Friend Peanut\backend\src\backend\FriendPeanut.Domain\obj\Debug\net10.0\FriendPeanut.Domain.GeneratedMSBuildEditorConfig.editorconfig
+F:\Yooora\Projects\Friend Peanut\backend\src\backend\FriendPeanut.Domain\obj\Debug\net10.0\FriendPeanut.Domain.AssemblyInfoInputs.cache
+F:\Yooora\Projects\Friend Peanut\backend\src\backend\FriendPeanut.Domain\obj\Debug\net10.0\FriendPeanut.Domain.AssemblyInfo.cs
+F:\Yooora\Projects\Friend Peanut\backend\src\backend\FriendPeanut.Domain\obj\Debug\net10.0\FriendPeanut.Domain.csproj.CoreCompileInputs.cache
+F:\Yooora\Projects\Friend Peanut\backend\src\backend\FriendPeanut.Domain\obj\Debug\net10.0\FriendPeanut.Domain.sourcelink.json
+F:\Yooora\Projects\Friend Peanut\backend\src\backend\FriendPeanut.Domain\obj\Debug\net10.0\FriendPeanut.Domain.dll
+F:\Yooora\Projects\Friend Peanut\backend\src\backend\FriendPeanut.Domain\obj\Debug\net10.0\refint\FriendPeanut.Domain.dll
+F:\Yooora\Projects\Friend Peanut\backend\src\backend\FriendPeanut.Domain\obj\Debug\net10.0\FriendPeanut.Domain.pdb
+F:\Yooora\Projects\Friend Peanut\backend\src\backend\FriendPeanut.Domain\obj\Debug\net10.0\ref\FriendPeanut.Domain.dll

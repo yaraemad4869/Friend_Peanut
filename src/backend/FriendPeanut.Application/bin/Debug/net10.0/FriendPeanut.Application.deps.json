@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "FriendPeanut.Application/1.0.0": {
+        "dependencies": {
+          "FriendPeanut.Domain": "1.0.0"
+        },
+        "runtime": {
+          "FriendPeanut.Application.dll": {}
+        }
+      },
+      "FriendPeanut.Domain/1.0.0": {
+        "runtime": {
+          "FriendPeanut.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "FriendPeanut.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "FriendPeanut.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

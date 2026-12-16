@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="FriendPeanut.Domain\FriendPeanut.Domain.csproj" />
+  <Project Path="FriendPeanut.Application\FriendPeanut.Application.csproj" />
+  <Project Path="FriendPeanut.Infrastructure\FriendPeanut.Infrastructure.csproj" />
+  <Project Path="FriendPeanut.Api\FriendPeanut.Api.csproj" />
+  <Project Path="..\..\tests\backend\Domain.UnitTests\FriendPeanut.Domain.UnitTests.csproj" />
+</Solution>

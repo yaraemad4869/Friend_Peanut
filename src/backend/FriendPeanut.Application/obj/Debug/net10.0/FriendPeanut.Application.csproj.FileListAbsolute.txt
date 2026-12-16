@@ -1,0 +1,16 @@
+F:\Yooora\Projects\Friend Peanut\backend\src\backend\FriendPeanut.Application\bin\Debug\net10.0\FriendPeanut.Application.deps.json
+F:\Yooora\Projects\Friend Peanut\backend\src\backend\FriendPeanut.Application\bin\Debug\net10.0\FriendPeanut.Application.dll
+F:\Yooora\Projects\Friend Peanut\backend\src\backend\FriendPeanut.Application\bin\Debug\net10.0\FriendPeanut.Application.pdb
+F:\Yooora\Projects\Friend Peanut\backend\src\backend\FriendPeanut.Application\bin\Debug\net10.0\FriendPeanut.Domain.dll
+F:\Yooora\Projects\Friend Peanut\backend\src\backend\FriendPeanut.Application\bin\Debug\net10.0\FriendPeanut.Domain.pdb
+F:\Yooora\Projects\Friend Peanut\backend\src\backend\FriendPeanut.Application\obj\Debug\net10.0\FriendPeanut.Application.csproj.AssemblyReference.cache
+F:\Yooora\Projects\Friend Peanut\backend\src\backend\FriendPeanut.Application\obj\Debug\net10.0\FriendPeanut.Application.GeneratedMSBuildEditorConfig.editorconfig
+F:\Yooora\Projects\Friend Peanut\backend\src\backend\FriendPeanut.Application\obj\Debug\net10.0\FriendPeanut.Application.AssemblyInfoInputs.cache
+F:\Yooora\Projects\Friend Peanut\backend\src\backend\FriendPeanut.Application\obj\Debug\net10.0\FriendPeanut.Application.AssemblyInfo.cs
+F:\Yooora\Projects\Friend Peanut\backend\src\backend\FriendPeanut.Application\obj\Debug\net10.0\FriendPeanut.Application.csproj.CoreCompileInputs.cache
+F:\Yooora\Projects\Friend Peanut\backend\src\backend\FriendPeanut.Application\obj\Debug\net10.0\FriendPeanut.Application.sourcelink.json
+F:\Yooora\Projects\Friend Peanut\backend\src\backend\FriendPeanut.Application\obj\Debug\net10.0\FriendPe.DFB17DEA.Up2Date
+F:\Yooora\Projects\Friend Peanut\backend\src\backend\FriendPeanut.Application\obj\Debug\net10.0\FriendPeanut.Application.dll
+F:\Yooora\Projects\Friend Peanut\backend\src\backend\FriendPeanut.Application\obj\Debug\net10.0\refint\FriendPeanut.Application.dll
+F:\Yooora\Projects\Friend Peanut\backend\src\backend\FriendPeanut.Application\obj\Debug\net10.0\FriendPeanut.Application.pdb
+F:\Yooora\Projects\Friend Peanut\backend\src\backend\FriendPeanut.Application\obj\Debug\net10.0\ref\FriendPeanut.Application.dll
