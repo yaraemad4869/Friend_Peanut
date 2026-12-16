@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FriendPeanut.Infrastructure")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+31a107512162bde39b0943db629055b433152676")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3ea7cd4062700b7f9714a079ee1064f906566a7a")]
 [assembly: System.Reflection.AssemblyProductAttribute("FriendPeanut.Infrastructure")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FriendPeanut.Infrastructure")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
